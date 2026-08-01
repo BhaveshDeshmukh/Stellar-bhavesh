@@ -1,16 +1,77 @@
-# React + Vite
+# ⭐ Stellar Payment dApp
+A modern decentralized payment application built on the Stellar Testnet using React, Vite, and Freighter Wallet.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 Features
+- 🔐 Connect Freighter Wallet
+- 💰 View XLM Balance
+- 📤 Send XLM Payments
+- 🆕 Automatically Create New Stellar Accounts
+- ⏳ Loading Spinner
+- 🔔 Toast Notifications
+- 📋 Copy Transaction Hash
+- 🌍 View Transaction on Stellar Expert
+- 🔄 Auto Refresh Wallet Balance
+- 📱 Responsive UI
+- 🎨 Modern Glassmorphism Design
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠 Tech Stack
+- React
+- Vite
+- Tailwind CSS
+- Stellar SDK
+- Freighter API
+- React Hot Toast
+- React Spinners
+- Vanta.js
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📂 Project Structure
+```
+src/
+ ├── components/
+ │    ├── Navbar.jsx
+ │    ├── Wallet.jsx
+ │    ├── Balance.jsx
+ │    └── SendPayment.jsx
+ │
+ ├── utils/
+ │    └── stellar.js
+ │
+ ├── App.jsx
+ └── main.jsx
+```
+---
 
-## Expanding the ESLint configuration
+## ⚙ Installation
+```bash
+git clone https://github.com/YOUR_USERNAME/stellar-payment-dapp.git
+cd stellar-payment-dapp
+npm install
+npm run dev
+```
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🌐 Live Demo
+Add your Vercel URL here.
+Example:
+https://stellar-payment-dapp.vercel.app
+
+---
+
+## 📸 Screenshots
+(Add screenshots here after uploading them to GitHub.)
+
+---
+
+## 🌟 Built for
+Stellar Developer White Belt Program
+
+---
+
+## 👨‍💻 Author
+Bhavesh Deshmukh
+GitHub:
+https://github.com/BhaveshDeshmukh
